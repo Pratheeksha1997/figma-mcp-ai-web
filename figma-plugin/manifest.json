@@ -1,0 +1,11 @@
+{
+  "name": "AI Design Standardizer",
+  "id": "ai-design-standardizer",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "index.html",
+  "editorType": ["figma"]
+}
+
+
+

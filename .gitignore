@@ -1,0 +1,26 @@
+# Logs
+backend/logs/
+*.log
+
+# Dependencies
+node_modules/
+backend/node_modules/
+figma-plugin/node_modules/
+
+# Build outputs
+backend/dist/
+*.js.map
+*.d.ts.map
+
+# Analysis output files
+backend/output/
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
